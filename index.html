@@ -56,6 +56,7 @@
           <p class="location-pill">上海市</p>
           <h1>张冉</h1>
           <p class="hero-role">数据分析 ERP方向</p>
+          <p class="hero-education-line">海南大学 物流管理学士</p>
           <p class="hero-summary">
             我具备数据分析处理 、ERP系统实施支持经验，关注复杂业务信息的结构化整理，
             习惯用数据、逻辑和清晰表达支持问题分析与协作推进。
@@ -63,25 +64,11 @@
           <div class="hero-actions">
             <a class="button primary" href="#projects">查看项目<svg><use href="#icon-arrow"></use></svg></a>
             <a class="button surface" href="#contact"><svg><use href="#icon-mail"></use></svg>联系我</a>
-            <a class="button surface" href="assets/resume-original.pdf" target="_blank" rel="noreferrer">PDF 简历</a>
+            <a class="button surface" href="个人简历/assets/resume-original.pdf" target="_blank" rel="noreferrer">PDF 简历</a>
           </div>
-        </div>
 
-        <aside class="profile-panel card-hover" aria-label="个人概览">
-          <div class="profile-gradient" aria-hidden="true"></div>
-          <div class="profile-inner">
-            <div class="profile-top">
-              <div class="photo-wrap">
-                <img src="assets/profile.jpg" alt="张冉个人照片" />
-                <span class="spark-badge"><svg><use href="#icon-sparkle"></use></svg></span>
-              </div>
-              <div class="mini-card">
-                <p>张冉</p>
-                <div><span>2002.07.18</span><span>男</span></div>
-              </div>
-            </div>
-            <h2>海南大学 物流管理学士</h2>
-            <div class="stats-grid">
+          <div class="hero-meta" aria-label="首屏补充信息">
+            <div class="hero-stats">
               <div>
                 <strong><svg><use href="#icon-chart"></use></svg>10+</strong>
                 <span>核心技能</span>
@@ -89,6 +76,87 @@
               <div>
                 <strong><svg><use href="#icon-briefcase"></use></svg>3</strong>
                 <span>项目展示</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-panel card-hover" id="match-panel" aria-label="岗位匹配度检测">
+          <div class="match-card">
+            <div class="match-front">
+              <div class="match-shell">
+                <div class="match-face-top">
+                  <span class="match-eyebrow">AI Match</span>
+                </div>
+                <div class="match-search-wrap">
+                  <div class="match-prompt">
+                    <svg class="match-icon"><use href="#icon-sparkle"></use></svg>
+                    <h3>输入岗位 JD</h3>
+                  </div>
+                  <div class="match-input-row">
+                    <input
+                      type="text"
+                      class="match-input"
+                      id="jd-input"
+                      placeholder="例如：ERP实施工程师、数据分析员..."
+                      autocomplete="off"
+                    />
+                    <button type="button" class="match-submit" id="match-submit" aria-label="开始匹配">
+                      <svg><use href="#icon-arrow"></use></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="match-back">
+              <div class="match-shell match-shell-back">
+                <div class="match-result-header">
+                  <div>
+                    <span class="match-eyebrow">Match Result</span>
+                    <h3>岗位匹配概览</h3>
+                  </div>
+                  <button class="match-reset" id="match-reset" aria-label="重新搜索">
+                    <svg><use href="#icon-arrow"></use></svg>
+                  </button>
+                </div>
+                <div class="match-overview">
+                  <div class="match-summary">
+                    <span class="match-summary-head"><svg><use href="#icon-sparkle"></use></svg>综合判断</span>
+                    <p id="match-summary-text"></p>
+                  </div>
+                </div>
+                <div class="match-scores">
+                  <div class="match-score-item">
+                    <div class="match-score-label">
+                      <span><svg><use href="#icon-code"></use></svg>技能匹配</span>
+                      <span class="match-score-value" data-score="skill">--</span>
+                    </div>
+                    <div class="match-progress-track">
+                      <div class="match-progress-bar" data-dimension="skill"></div>
+                    </div>
+                    <p class="match-score-desc" data-desc="skill"></p>
+                  </div>
+                  <div class="match-score-item">
+                    <div class="match-score-label">
+                      <span><svg><use href="#icon-brain"></use></svg>素养匹配</span>
+                      <span class="match-score-value" data-score="quality">--</span>
+                    </div>
+                    <div class="match-progress-track">
+                      <div class="match-progress-bar" data-dimension="quality"></div>
+                    </div>
+                    <p class="match-score-desc" data-desc="quality"></p>
+                  </div>
+                  <div class="match-score-item">
+                    <div class="match-score-label">
+                      <span><svg><use href="#icon-handshake"></use></svg>价值观匹配</span>
+                      <span class="match-score-value" data-score="value">--</span>
+                    </div>
+                    <div class="match-progress-track">
+                      <div class="match-progress-bar" data-dimension="value"></div>
+                    </div>
+                    <p class="match-score-desc" data-desc="value"></p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -103,22 +171,22 @@
         </div>
 
         <div class="about-grid">
-          <article class="glass-card compact-card card-hover">
+          <article class="glass-card compact-card card-lift">
             <span class="icon-bubble lavender"><svg><use href="#icon-user"></use></svg></span>
             <h3>基础信息</h3>
             <p>男，2002.07.18 出生，目前 base 上海市徐汇区，求职方向聚焦 ERP 实施、供应链信息化与数据分析支持。</p>
           </article>
-          <article class="glass-card compact-card card-hover">
+          <article class="glass-card compact-card card-lift">
             <span class="icon-bubble sky"><svg><use href="#icon-sparkle"></use></svg></span>
             <h3>学习习惯</h3>
             <p>保持阅读和观察习惯，愿意从细节中理解人与信息的关系，也会主动复盘工具和业务流程。</p>
           </article>
-          <article class="glass-card compact-card card-hover">
+          <article class="glass-card compact-card card-lift">
             <span class="icon-bubble lavender"><svg><use href="#icon-brain"></use></svg></span>
             <h3>逻辑能力</h3>
             <p>具备较好的学习能力和抽象思维能力，习惯从数学、流程和数据结构角度拆解问题。</p>
           </article>
-          <article class="glass-card compact-card card-hover">
+          <article class="glass-card compact-card card-lift">
             <span class="icon-bubble blush"><svg><use href="#icon-handshake"></use></svg></span>
             <h3>协作方式</h3>
             <p>重视沟通与责任感，能够与不同背景的人协作，在共同目标下推进任务落地。</p>
@@ -203,7 +271,7 @@
       </section>
 
       <section class="section split-block" id="skills">
-        <article class="glass-card big-card">
+        <article class="glass-card big-card card-hover">
           <div class="section-heading compact">
             <p>Skills</p>
             <h2>职业技能</h2>
@@ -225,7 +293,7 @@
           </div>
         </article>
 
-        <article class="glass-card big-card" id="interests">
+        <article class="glass-card big-card card-hover" id="interests">
           <div class="section-heading compact">
             <p>Interests</p>
             <h2>爱好</h2>
@@ -249,7 +317,7 @@
           <div class="contact-actions">
             <a href="mailto:ranzhang.hireme@gmail.com"><svg><use href="#icon-mail"></use></svg>邮箱 · ranzhang.hireme@gmail.com</a>
             <a href="#contact"><svg><use href="#icon-location"></use></svg>城市 · 上海市徐汇区</a>
-            <a href="assets/resume-original.pdf" download><svg><use href="#icon-book"></use></svg>下载原 PDF</a>
+            <a href="个人简历/assets/resume-original.pdf" download><svg><use href="#icon-book"></use></svg>下载原 PDF</a>
           </div>
         </div>
       </section>
